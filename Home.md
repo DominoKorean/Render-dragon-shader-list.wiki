@@ -1,6 +1,6 @@
 # Source
-### WIndow10 Edition x86 Shader List
-https://github.com/DominoKorean/Render-dragon-shader-list/wiki/WIndow10-Edition-x86-Shader-List
+### Window10 Edition x86 Shader List
+https://github.com/DominoKorean/Render-dragon-shader-list/wiki/Window10-Edition-x86-Shader-List
 <br/>
 <br/>
 # Translation

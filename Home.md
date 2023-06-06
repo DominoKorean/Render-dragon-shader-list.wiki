@@ -2,6 +2,9 @@
 ### Window10 Edition x86 Shader List
 https://github.com/DominoKorean/Render-dragon-shader-list/wiki/Window10-Edition-x86-Shader-List
 <br/>
+### Better RTX shader List
+https://github.com/DominoKorean/Render-dragon-shader-list/wiki/Better-RTX-shader-List
+<br/>
 <br/>
 # Translation
 ### MaterialBinLoader README.md Translation

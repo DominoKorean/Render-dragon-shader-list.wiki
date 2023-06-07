@@ -1,4 +1,4 @@
-# BetterRTX를 위한 PowerShell 설치 프로그램
+BetterRTX를 위한 PowerShell 설치 프로그램
 
 참고: 사전 릴리스 버전은 작은 버그나 문제가 있을 수 있습니다.
 

@@ -1,6 +1,6 @@
-BetterRTX PowerShell 安装程序
+BetterRTX PowerShell 安装程序 !
 
-请注意，预发布版本可能存在一些小错误或问题 !
+请注意，预发布版本可能存在一些小错误或问题。
 
 
 # 安装步骤

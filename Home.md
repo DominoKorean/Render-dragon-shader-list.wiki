@@ -2,16 +2,13 @@
 ### [Window10 Edition x86 Shader List](https://github.com/DominoKorean/Render-dragon-shader-list/wiki/Window10-Edition-x86-Shader-List)
 
 <br/>
-<br/>
 
 ### [Better RTX shader List](https://github.com/DominoKorean/Render-dragon-shader-list/wiki/Better-RTX-shader-List)
 
 <br/>
-<br/>
 
 ### [Patched app](https://github.com/DominoKorean/Render-dragon-shader-list/wiki/Patched-app)
 
-<br/>
 <br/>
 <br/>
 

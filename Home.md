@@ -1,3 +1,7 @@
+> [!NOTE]
+>This Wiki page is no longer in use.
+
+
 # [Window10 Edition x86 Shader List](https://github.com/DominoKorean/Render-dragon-shader-list/wiki/Window10-Edition-x86-Shader-List)
 
 <br/>

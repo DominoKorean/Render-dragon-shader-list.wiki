@@ -1,1 +1,0 @@
-https://github.com/DominoKorean/Render-dragon-shader-list/blob/main/patchedapp.md

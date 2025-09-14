@@ -1,16 +1,2 @@
 > [!NOTE]
 >This Wiki page is no longer in use.
-
-
-# [Window10 Edition x86 Shader List](https://github.com/DominoKorean/Render-dragon-shader-list/wiki/Window10-Edition-x86-Shader-List)
-
-
-
-# README Translation
-
-### MaterialBinLoader README.md Translation
-* [English](https://github.com/DominoKorean/Render-dragon-shader-list/wiki/MaterialBinLoader-README.md-Translation-%5BEnglish%5D)
-* [Korean/한국어](https://github.com/DominoKorean/Render-dragon-shader-list/wiki/MaterialBinLoader-README.md-번역본-%5BKorean%5D)
-
-### BetterRenderDragon README.md Translation
-* [Korean/한국어](https://github.com/DominoKorean/Render-dragon-shader-list/wiki/BetterRenderDragon-README.md-번역본-%5BKorean%5D)
